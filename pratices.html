@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h1 id="myH"></h1>
+    <p id="myP"></p>
+
+    <script>
+        var x = "JavaScript ,Comments";
+
+        document.getElementById("myH").innerHTML = x;
+        // Change paragraph:
+        document.getElementById("myP").innerHTML = "My first paragraph.";
+
+        //Current date and time 
+
+        const now = new Date();
+        console.log(now.getFullYear(2027))
+        const specificdate = new Date("2026-07-04")
+        console.log(specificdate)
+        const partytime = new Date(2026, 5, 3, 3, 30, 36)
+        console.log(partytime)
+
+
+        const pattern = /hello/i;
+        const pattern1 = new RegExp('hello', 'i');
+
+
+        //regex.test(string):Returns ture is the pattern matches ,false if it doesn't.
+        const eamilpattern = /@gmail\.com/;
+        console.log(eamilpattern.test("@gmail.com"));
+
+        const text = "The rain in Spain stays mainly in the plain.";
+        const result = text.match(/ain/g);
+        // 'g' flag means global (find all matches)
+        console.log(result);
+        // ['ain', 'ain', 'ain', 'ain']
+    </script>
+
+</body>
+
+</html>
